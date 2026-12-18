@@ -48,7 +48,7 @@ w_metadata untappedgg_companion apps \
     file1='Untapped.gg+Companion+Stable+Installer.exe' \
     installed_exe1="${W_LOCALAPPDATA_WIN}\\Programs\\untapped-companion\\Untapped.gg Companion.exe"
 
-UNTAPPEDGG_COMPANION_CHECKSUM="9885c6d3819d7a743821dd5e39409bff384fced3b34168a4e2bbc5a013e719e3"
+UNTAPPEDGG_COMPANION_CHECKSUM="a3ba8b1d11a3c1591a476962c91c077c39cfaa9efc0053f1802fbb97f29799b2"
 
 load_untappedgg_companion() {
     w_download "https://companion.untapped.gg/releases/${file1}" "${UNTAPPEDGG_COMPANION_CHECKSUM}"
